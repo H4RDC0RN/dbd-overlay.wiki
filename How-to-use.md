@@ -16,7 +16,7 @@
 ### Common usage
 #### Auto mode
 - Turn on '_Auto mode_' toggle
-- Map overlay will be automaticaly changed when you loaded to map in game (DBD should be active at this moment)
+- Map overlay will be automaticaly changed when you are loaded to map in game (DBD should be active at this moment)
 #### Manual mode
 
 In some cases '_Auto mode_' is not able to recognize text correctly, so you can use '_Manual mode_' to apply corresponding overlay.
@@ -28,7 +28,7 @@ To do this:
 
 #### Switching map variations
 
-Some map variations has the same name so app can't decide which exactly overlay apply.
+Some map variations has the same name so app can't decide which exactly overlay to apply.
 
 
 In this case you can switch map overlay manually:
