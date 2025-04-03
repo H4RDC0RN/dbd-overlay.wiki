@@ -3,7 +3,7 @@
 - Open '_Settings_' tab
 - Choose your language in '_Download more_' dropdown
 - Click '_Download_' button
-- Wait for download (several sec)
+- Wait for download (several secs)
 - Set '_Select_' dropdown to downloaded language
 
 ### Map overlay settings
