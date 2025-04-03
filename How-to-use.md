@@ -6,7 +6,7 @@
 - Wait for download (several sec)
 - Set '_Select_' dropdown to downloaded language
 
-### Map overlay settings:
+### Map overlay settings
 #### Change position
 - Turn on '_Change position_' toggle
 - Drag overlay wherever you want
