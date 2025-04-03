@@ -19,7 +19,7 @@
 - Map overlay will be automaticaly changed when you loaded to map in game (DBD should be active at this moment)
 #### Manual mode
 
-In some cases 'Auto mode' is not able to recognize text correctly, so you can use 'Manual mode' to apply corresponding overlay.
+In some cases '_Auto mode_' is not able to recognize text correctly, so you can use '_Manual mode_' to apply corresponding overlay.
 
 To do this:
 - Open ESC menu in game
