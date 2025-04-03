@@ -1,6 +1,6 @@
 ### Application first launch settings
 #### If you don't use english in DBD 
-- Open 'Settings' tab
+- Open '_Settings_' tab
 - Choose your language in 'Download more' dropdown
 - Click 'Download' button
 - Wait for download (several sec)
